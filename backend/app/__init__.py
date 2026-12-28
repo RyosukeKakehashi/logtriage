@@ -1,0 +1,1 @@
+"""LogTriage backend application package."""
